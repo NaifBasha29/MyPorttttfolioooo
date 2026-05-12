@@ -27,13 +27,13 @@
     justify-content: flex-start;
     margin-bottom: var(--space-12);
     width: 50%;
-    padding-right: var(--space-10);
+    padding-right: var(--space-8);
 }
 
 .timeline-item.right {
     margin-left: 50%;
     padding-right: 0;
-    padding-left: var(--space-10);
+    padding-left: var(--space-8);
 }
 
 /* Marker */

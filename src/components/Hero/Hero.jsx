@@ -5,7 +5,7 @@ import './Hero.css';
 const Hero = () => {
   const [displayedText, setDisplayedText] = useState('');
   const [isTyping, setIsTyping] = useState(true);
-  const titles = ['React Developer', 'Frontend Engineer', 'UI Enthusiast', 'Problem Solver'];
+  const titles = ['MERN Stack Developer', 'Full Stack Developer', 'React Native Developer', 'Problem Solver'];
   const [titleIndex, setTitleIndex] = useState(0);
 
   useEffect(() => {
@@ -69,8 +69,7 @@ const Hero = () => {
           </div>
           
           <p className="hero-description">
-            {personalInfo.tagline}. I specialize in building exceptional digital 
-            experiences using React and modern web technologies.
+            {personalInfo.bio}
           </p>
 
           <div className="hero-cta">

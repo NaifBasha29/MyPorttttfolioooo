@@ -4,9 +4,11 @@
 
 .contact-grid {
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: var(--space-12);
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
     align-items: start;
+    max-width: 600px;
+    margin: 0 auto;
 }
 
 /* Contact Info */

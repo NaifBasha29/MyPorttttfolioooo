@@ -157,7 +157,7 @@ ul, ol {
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 var(--space-6);
+  padding: 0 var(--space-8);
 }
 
 /* Section */
@@ -288,11 +288,11 @@ ul, ol {
 
 @media (max-width: 768px) {
   .container {
-    padding: 0 var(--space-4);
+    padding: 0 var(--space-5);
   }
   
   .section {
-    padding: var(--space-12) 0;
+    padding: var(--space-16) 0;
   }
   
   .section-title {
