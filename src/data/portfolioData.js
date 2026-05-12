@@ -1,3 +1,5 @@
+import avatarImg from '../assets/IMG_5574.jpg';
+
 // Portfolio Data - Easy to customize
 export const personalInfo = {
   name: "Naif Basha R",
@@ -7,7 +9,7 @@ export const personalInfo = {
   email: "naifbasha2003@gmail.com",
   phone: "+91-95000-04821",
   location: "Chennai, Tamil Nadu - 600033",
-  avatar: "src/assets/IMG_5574.jpg",
+  avatar: avatarImg,
   resume: "/resume.pdf",
   social: {
     github: "https://github.com/NaifBasha29",
